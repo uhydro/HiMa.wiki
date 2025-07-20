@@ -8,4 +8,4 @@ The following topics need to be dealt with:
 
 - cluster analysis, k-means
 - principal component analysis
-- Kolmogorov-Smirnov test
+- KolmogorovSmirnov test
